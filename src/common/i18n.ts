@@ -4,6 +4,7 @@ import en from './locales/en.json';
 import es from './locales/es.json';
 import fr from './locales/fr.json';
 import hi from './locales/hi.json';
+import hu from './locales/hu.json';
 import it from './locales/it.json';
 import ja from './locales/ja.json';
 import ko from './locales/ko.json';
@@ -29,6 +30,7 @@ const resources = {
     pl: { translation: pl },
     tr: { translation: tr },
     uk: { translation: uk },
+    hu: { translation: hu },
     hi: { translation: hi },
     'pt-BR': { translation: ptBR },
 };
