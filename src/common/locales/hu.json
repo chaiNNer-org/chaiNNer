@@ -1,0 +1,403 @@
+{
+    "alert": {
+        "button": {
+            "ok": "OK",
+            "openLogsFolder": "Naplómappa megnyitása",
+            "exitApplication": "Kilépés az alkalmazásból",
+            "copyToClipboard": "Másolás vágólapra"
+        },
+        "stackTrace": "Hívási verem",
+        "title": {
+            "systemInformation": "Rendszerinformáció"
+        }
+    },
+    "common": {
+        "cancel": "Mégse",
+        "close": "Bezárás",
+        "settings": "Beállítások"
+    },
+    "error": {
+        "error": "Hiba",
+        "message": {
+            "criticalBackend": "Kritikus hiba történt a háttérprogramtól kapott node-adatok feldolgozása közben."
+        },
+        "title": {
+            "unableToProcessNodes": "A háttérprogram node-jai nem dolgozhatók fel."
+        }
+    },
+    "header": {
+        "alpha": "Alfa",
+        "pause": "Szünet",
+        "pauseButton": "Szünet gomb",
+        "resume": "Folytatás",
+        "run": "Indítás",
+        "runButton": "Indítás gomb",
+        "stop": "Leállítás",
+        "stopButton": "Leállítás gomb",
+        "updateAvailable": "Frissítés elérhető ({{version}})",
+        "updateAvailableAria": "Frissítés elérhető",
+        "updateChangelog": "Frissítés változásai",
+        "updateAvailableTitle": "Frissítés elérhető ({{version}})",
+        "updateAvailableMessage": "Elérhető a(z) {{version}} verzió frissítése. Megnézed a változások listáját?",
+        "viewReleaseOnGitHub": "Kiadás megtekintése GitHubon",
+        "downloadFromWebsite": "Letöltés a chaiNNer.app oldalról",
+        "ignoreUpdate": "Frissítés mellőzése",
+        "viewUpdate": "Frissítés megtekintése"
+    },
+    "inputs": {
+        "copyInputOverrideId": "Bemeneti felülírás azonosítójának másolása",
+        "directory": {
+            "clear": "Törlés",
+            "copyFullDirectoryPath": "Teljes mappaútvonal másolása",
+            "openInFileExplorer": "Megnyitás fájlkezelőben",
+            "selectDirectory": "Válassz mappát...",
+            "clickToSelect": "Kattints a kiválasztáshoz..."
+        },
+        "extractValueIntoNode": "Érték kiemelése node-ba",
+        "file": {
+            "clear": "Törlés",
+            "copyFileName": "Fájlnév másolása",
+            "copyFullFilePath": "Teljes fájlútvonal másolása",
+            "openInFileExplorer": "Megnyitás fájlkezelőben",
+            "selectFile": "Válassz fájlt...",
+            "clickToSelectFile": "Kattints fájl kiválasztásához..."
+        },
+        "number": {
+            "copyText": "Szám másolása",
+            "paste": "Beillesztés"
+        },
+        "text": {
+            "copyText": "Szöveg másolása",
+            "paste": "Beillesztés",
+            "invalidCharacter": "Érvénytelen karakter: '{{character}}' (U+{{codePoint}})."
+        },
+        "addInput": "Bemenet hozzáadása",
+        "colorCompare": {
+            "old": "régi",
+            "new": "új"
+        },
+        "rgbHex": {
+            "hex": "Hex"
+        }
+    },
+    "outputs": {
+        "largeImage": {
+            "imageNotAvailable": "A kép nem elérhető.",
+            "imagePreviewFailed": "A kép előnézete nem tölthető be, valószínűleg nem támogatott fájltípus."
+        },
+        "model": {
+            "modelNotAvailable": "A modell adatai nem elérhetők."
+        }
+    },
+    "settings": {
+        "title": "Beállítások",
+        "restartChaiNNer": "chaiNNer újraindítása",
+        "tabs": {
+            "appearance": "Megjelenés",
+            "environment": "Környezet",
+            "python": "Python",
+            "advanced": "Haladó"
+        },
+        "appearance": {
+            "colorTheme": {
+                "label": "Színtéma",
+                "description": "Válaszd ki a chaiNNer megjelenésének témáját.",
+                "options": {
+                    "dark": "Sötét",
+                    "light": "Világos",
+                    "system": "Rendszer",
+                    "charcoal": "Faszén",
+                    "coffee": "Kávé",
+                    "blueberry": "Áfonya",
+                    "dusk": "Alkony",
+                    "oled": "OLED",
+                    "cyberpunk": "Cyberpunk",
+                    "mixer": "Mixer3D",
+                    "notreal": "NotRealEngine",
+                    "comfort": "ComfortUI"
+                }
+            },
+            "language": {
+                "label": "Nyelv",
+                "description": "Válaszd ki a chaiNNer felületének nyelvét."
+            },
+            "chainAnimation": {
+                "label": "Lánc animációja",
+                "description": "A lánc feldolgozási állapotát mutató animációk bekapcsolása."
+            },
+            "minimap": {
+                "label": "Minitékép",
+                "description": "Az aktuális lánc minitéképének bekapcsolása a node-szerkesztő jobb alsó sarkában."
+            },
+            "snapToGrid": {
+                "label": "Rácshoz igazítás",
+                "description": "A node-ok rácshoz igazításának bekapcsolása."
+            },
+            "snapToGridAmount": {
+                "label": "Rácshoz igazítás mértéke",
+                "description": "A rács igazításának mértéke."
+            },
+            "viewportExportPadding": {
+                "label": "Nézet PNG-exportjának margója",
+                "description": "A nézet PNG-exportjához tartozó margó mértéke."
+            }
+        },
+        "environment": {
+            "startupTemplate": {
+                "label": "Indítási sablon",
+                "description": "Állíts be egy láncsablont, amelyet a chaiNNer induláskor alapértelmezettként használ.",
+                "placeholder": "Válassz fájlt...",
+                "clear": "Törlés",
+                "pickFile": "Indítási sablonfájl kiválasztása"
+            },
+            "selectChain": "Lánc kiválasztása"
+        },
+        "python": {
+            "general": "Általános",
+            "useSystemPython": {
+                "label": "Rendszer-Python használata (újraindítás szükséges)",
+                "description": "A chaiNNer feldolgozásához a beépített Python helyett a rendszer Pythont használja (nem ajánlott)"
+            },
+            "systemPythonLocation": {
+                "label": "Rendszer-Python helye (opcionális)",
+                "description": "Ha szeretnéd, megadhatsz egy konkrét Python programot az alapértelmezett 'python3' vagy 'python' helyett. Ez akkor hasznos, ha több Python-verzió van telepítve, és egy konkrétat szeretnél kiválasztani.",
+                "placeholder": "Válassz fájlt...",
+                "clear": "Törlés",
+                "pickFile": "Rendszer-Python helyének kiválasztása"
+            }
+        },
+        "advanced": {
+            "checkForUpdates": {
+                "label": "Frissítések keresése induláskor",
+                "description": "Az induláskori frissítéskeresés be- és kikapcsolása."
+            },
+            "hardwareAcceleration": {
+                "label": "Hardveres gyorsítás bekapcsolása (újraindítás szükséges)",
+                "description": "GPU-s megjelenítés bekapcsolása a felülethez. Óvatosan használd, mert jelentősen csökkentheti a GPU teljesítményét képfeldolgozáskor."
+            },
+            "allowMultipleInstances": {
+                "label": "Több egyidejű példány engedélyezése",
+                "description": "A chaiNNer több egyidejű példányának engedélyezése. Ez nem ajánlott, de ha a láncod nem használja ki eléggé a rendszer erőforrásait, hasznos lehet a párhuzamos futtatáshoz."
+            }
+        },
+        "noOptionsFound": "Nincs találat.",
+        "clearCache": "Gyorsítótár ürítése"
+    },
+    "setup": {
+        "checkingPort": "Szabad port keresése...",
+        "checkingPython": "Rendszerkörnyezet ellenőrzése érvényes Pythonra...",
+        "downloadingPython": "Beépített Python letöltése...",
+        "extractingPython": "Letöltött fájlok kicsomagolása...",
+        "loading": "Betöltés...",
+        "startingBackend": "Háttérfolyamat indítása..."
+    },
+    "typeTags": {
+        "optional": "opcionális"
+    },
+    "groups": {
+        "seed": {
+            "randomSeed": "Véletlen mag",
+            "randomSeedAria": "Véletlen mag"
+        }
+    },
+    "timer": {
+        "executionTook": "A végrehajtás körülbelül {{duration}} ideig tartott."
+    },
+    "linkedInputs": {
+        "currentlyLinked": "A(z) {{inputs}} értékei jelenleg ugyanahhoz az értékhez vannak kapcsolva. A kapcsolat megszüntetéséhez kattints ide.",
+        "clickToLink": "Kattints ide, hogy a(z) {{inputs}} ugyanahhoz az értékhez kapcsolódjon."
+    },
+    "languages": {
+        "english": "English",
+        "spanish": "Español",
+        "german": "Deutsch",
+        "french": "Français",
+        "italian": "Italiano",
+        "japanese": "日本語",
+        "chinese": "中文",
+        "russian": "Русский",
+        "korean": "한국어",
+        "dutch": "Nederlands",
+        "polish": "Polski",
+        "turkish": "Türkçe",
+        "ukrainian": "Українська",
+        "hungarian": "Magyar",
+        "hindi": "हिन्दी",
+        "brazilianPortuguese": "Português (Brasil)"
+    },
+    "search": {
+        "placeholder": "Keresés...",
+        "missingNodes": "Hiányzó node-ok? Kattints a függőségkezelő megnyitásához!",
+        "noCompatibleNodes": "Nem található kompatibilis node."
+    },
+    "favorites": {
+        "title": "Kedvencek",
+        "noFavorites": "Nincsenek kedvencek.",
+        "addFavoritesTooltip": "Kedvenceket úgy adhatsz hozzá, hogy jobb gombbal kattintasz a node-okra, és kiválasztod a Hozzáadás a kedvencekhez lehetőséget.",
+        "addFavoritesTooltipExpanded": "Kedvenceket úgy adhatsz hozzá, hogy a node-ok fölé viszed az egeret és a <star/> ikonra kattintasz, vagy jobb gombbal kattintva kiválasztod a Hozzáadás a kedvencekhez lehetőséget.",
+        "addToFavorites": "Hozzáadás a kedvencekhez",
+        "removeFromFavorites": "Eltávolítás a kedvencekből"
+    },
+    "documentation": {
+        "title": "Node-dokumentáció",
+        "openDocumentation": "Dokumentáció megnyitása"
+    },
+    "dependencyManager": {
+        "title": "Függőségkezelő",
+        "manageDependencies": "Függőségek kezelése",
+        "updatesAvailable": "Frissítések elérhetők",
+        "updatesAvailableDescription_one": "{{count}} csomaghoz érhető el függőségfrissítés.",
+        "updatesAvailableDescription_other": "{{count}} csomaghoz érhető el függőségfrissítés.",
+        "openDependencyManager": "Függőségkezelő megnyitása",
+        "packages": "Csomagok",
+        "features": "Funkciók",
+        "refresh": "Frissítés",
+        "install": "Telepítés",
+        "update": "Frissítés",
+        "uninstall": "Eltávolítás",
+        "close": "Bezárás",
+        "missing": "Hiányzik",
+        "outdated": "Elavult",
+        "unavailable": "Nem elérhető",
+        "enabled": "Bekapcsolva",
+        "disabled": "Kikapcsolva",
+        "python": "Python",
+        "system": "Rendszer",
+        "integrated": "Beépített",
+        "advanced": "Haladó",
+        "installationMode": "Telepítési mód",
+        "normal": "Normál",
+        "manualCopy": "Kézi/Másolás",
+        "consoleOutput": "Konzolkimenet:",
+        "commandCopied": "Parancs vágólapra másolva",
+        "commandCopiedDescription": "Nyiss meg egy külső terminált, illeszd be a parancsot, és futtasd. Amikor végzett, indítsd újra kézzel a chaiNNert.",
+        "uninstallTitle": "Eltávolítás",
+        "uninstallMessage": "Biztosan eltávolítod: {{name}}?",
+        "unsavedChanges": "Nem mentett módosítások",
+        "unsavedChangesMessage": "A(z) {{name}} eltávolításával elveszítheted a nem mentett módosításaidat.\n\nBiztosan eltávolítod: {{name}}?",
+        "cancel": "Mégse",
+        "installing": "{{name}} telepítése...",
+        "uninstalling": "{{name}} eltávolítása...",
+        "copyPythonPath": "Python-útvonal másolása vágólapra",
+        "pythonPath": "A Python útvonala:",
+        "installAllPackages": "{{operations}} minden csomagra ({{size}})",
+        "package_one": "csomag",
+        "package_other": "csomag",
+        "brackets": {
+            "open": "[",
+            "close": "]"
+        }
+    },
+    "note": {
+        "editMode": "Szerkesztési mód",
+        "editContent": "Tartalom szerkesztése",
+        "markdownMode": "Markdown mód",
+        "viewMarkdown": "Markdown megtekintése"
+    },
+    "node": {
+        "disableHint": "Tipp: a lehetőségek közötti váltáshoz használd a Ctrl+kattintást.",
+        "note": {
+            "placeholder": "Jegyzet szövege"
+        },
+        "implementationError": "Megvalósítási hiba",
+        "implementationErrorMessage": "Nem határozhatók meg a(z) {{nodeName}} node legfontosabb adatai ({{schemaId}}).",
+        "enable": "Bekapcsolás",
+        "disable": "Kikapcsolás",
+        "skip": "Kihagyás",
+        "eta": "Hátralévő idő:",
+        "outdated": "Elavult",
+        "paused": "Szüneteltetve",
+        "finished": "Kész"
+    },
+    "color": {
+        "resetToOld": "Visszaállítás a régi színre",
+        "acceptNew": "Új szín elfogadása"
+    },
+    "support": {
+        "koFiTooltip": "Támogasd a chaiNNert Ko-fin",
+        "koFiAria": "chaiNNer támogatása",
+        "koFiButton": "chaiNNer támogatása"
+    },
+    "edge": {
+        "removeEdge": "Él eltávolítása gomb"
+    },
+    "breakpoint": {
+        "removeBreakpoint": "Töréspont eltávolítása",
+        "removeEdge": "Él eltávolítása"
+    },
+    "tooltips": {
+        "addNodesToCanvas": "Node-okat dupla kattintással vagy húzással adhatsz a vászonhoz.",
+        "collapseExpandCategories": "Kategóriák összecsukása/kinyitása"
+    },
+    "nodeMenu": {
+        "copy": "Másolás",
+        "duplicate": "Duplikálás",
+        "resetNode": "Node visszaállítása",
+        "resetInputs": "Bemenetek visszaállítása",
+        "resetConnections": "Kapcsolatok visszaállítása",
+        "resetAll": "Minden visszaállítása",
+        "enable": "Bekapcsolás",
+        "disable": "Kikapcsolás",
+        "skip": "Kihagyás",
+        "unlock": "Feloldás",
+        "lock": "Zárolás",
+        "refreshPreview": "Előnézet frissítése",
+        "delete": "Törlés",
+        "openDocumentation": "Dokumentáció megnyitása"
+    },
+    "nodesMenu": {
+        "copy": "Másolás",
+        "duplicate": "Duplikálás",
+        "resetNodes": "Node-ok visszaállítása",
+        "resetInputs": "Bemenetek visszaállítása",
+        "resetConnections": "Kapcsolatok visszaállítása",
+        "resetAll": "Minden visszaállítása",
+        "enableAll": "Mind bekapcsolása",
+        "disableAll": "Mind kikapcsolása",
+        "delete": "Törlés"
+    },
+    "edgeMenu": {
+        "addBreakpoint": "Töréspont hozzáadása",
+        "delete": "Törlés"
+    },
+    "nodeSelector": {
+        "missingDependencies": "Hiányzó függőségek.",
+        "unableToImport": "A node(ok) nem importálhatók.",
+        "clickToInstall": "Kattints a függőségkezelő megnyitásához a(z) {{packageName}} telepítéséhez.",
+        "criticalImportError": "Kritikus importálási hiba történt egy függőséggel ebben a csomagban: {{packageName}}.",
+        "nodes": "Node-ok"
+    },
+    "nodeDocumentation": {
+        "conditionExplanation": {
+            "condition": "Feltétel:",
+            "allConditions": "Az alábbi feltételek mindegyikének teljesülnie kell:",
+            "anyCondition": "Az alábbi feltételek közül legalább egynek teljesülnie kell:",
+            "enumIs": "A(z) <name>{{name}}</name> értéke: <options/>.",
+            "enumIsNot": "A(z) <name>{{name}}</name> értéke nem: <options/>.",
+            "enumIsOneOf": "A(z) <name>{{name}}</name> értéke ezek egyike: <options/>.",
+            "enumIsNotOneOf": "A(z) <name>{{name}}</name> értéke nem ezek egyike: <options/>.",
+            "typeIs": "A(z) <name>{{name}}</name> típusa: {{type}}.",
+            "typeIsNot": "A(z) <name>{{name}}</name> típusa nem: {{type}}.",
+            "typeIsOfType": "A(z) <name>{{name}}</name> típusa: <type/>.",
+            "typeIsNotOfType": "A(z) <name>{{name}}</name> típusa nem: <type/>."
+        },
+        "nodeDocs": {
+            "optional": "opcionális",
+            "sequenced": "(Sorrendben)",
+            "supportedFileTypes": "Támogatott fájltípusok:",
+            "primaryInputDescription": "Ez a bemenet az elsődleges bemenet a támogatott fájltípusaihoz. Ez azt jelenti, hogy a támogatott fájlokat behúzhatod a chaiNNerbe, és az automatikusan létrehoz egy node-ot ezzel a bemenettel kitöltve.",
+            "options": "Lehetőségek:",
+            "type": "Típus:",
+            "inputs": "Bemenetek",
+            "noInputs": "Ennek a node-nak nincsenek bemenetei.",
+            "outputs": "Kimenetek",
+            "noOutputs": "Ennek a node-nak nincsenek kimenetei.",
+            "seeAlso": "Lásd még",
+            "character_one": "karakter",
+            "character_other": "karakter"
+        },
+        "nodesList": {
+            "noNodesFound": "Nem található node"
+        }
+    }
+}
